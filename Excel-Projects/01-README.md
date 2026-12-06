@@ -1,5 +1,6 @@
-This project includes:
+# Excel Project 1
 
-Raw Data
-Cleaned Data
-Data Analysis
+This project includes:
+- Raw Data
+- Cleaned Data
+- Data Analysis
