@@ -1,0 +1,10 @@
+-- Create Datebase
+CREATE DATABASE DataWarehouse;
+
+USE DataWarehouse;
+
+-- Creating Database for each layer
+-- In mysql database or schema means same
+CREATE SCHEMA bronze;
+CREATE SCHEMA silver;
+CREATE SCHEMA gold;
