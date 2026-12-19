@@ -1,4 +1,4 @@
-Olist Brazilian E-Commerce Sales Analysis | Power BI
+Olist Brazilian E-Commerce Sales Analysis
 
 Project Overview
 
@@ -88,8 +88,3 @@ Key Learning Outcomes
 - Writing DAX measures for business KPIs.
 - Designing interactive dashboards for business analysis.
 
-
-
-Project Type: Data Analytics | Business Intelligence
-
-Created using: Microsoft Power BI
